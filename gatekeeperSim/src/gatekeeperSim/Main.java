@@ -2,7 +2,7 @@ package gatekeeperSim;
 
 public class Main {
 
-	public static void main(String[] args) {
-		System.out.println("Start symulacji...");
-	}
+    public static void main(String[] args) {
+        new Game().run();
+    }
 }
